@@ -6,8 +6,9 @@ Day Counter displays the number of days that have passed in your world in the ac
 
 - A day counter above the hotbar that is always up to date and does not flicker.
 - Four styles to choose from: `DAY 12`, `12`, `12 | 14:30` and `DAY 12 | 14:30`.
+- Eight text colors, each in normal or bold.
 - Every player can show or hide the counter for themselves with `/trigger dc_toggle`.
-- A settings menu in the pause screen to pick a style, which can also be opened with `/trigger dc_menu`.
+- A settings menu in the pause screen to change the style, color and text, which can also be opened with `/trigger dc_menu`.
 - A clean way to remove the pack with `/function daycounter:uninstall`.
 
 All settings are personal and only affect the player who changes them. Before removing the datapack from a world, run `/function daycounter:uninstall` once to delete its scoreboards and tags.
