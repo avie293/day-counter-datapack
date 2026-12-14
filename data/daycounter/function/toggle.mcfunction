@@ -11,3 +11,4 @@ tellraw @s[tag=dc_hidden] [{"text":"Day Counter ","color":"gold"},{"text":"hidde
 tellraw @s[tag=!dc_hidden] [{"text":"Day Counter ","color":"gold"},{"text":"shown","color":"green"}]
 
 scoreboard players set @s dc_toggle 0
+dialog clear @s

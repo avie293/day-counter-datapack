@@ -1,6 +1,7 @@
 4.0.1 | 26.1 - 26.4
 - Added three more counter styles: only the number, the number with the time, and the day with the time
 - Every player can choose a style in the pause screen menu or with /trigger dc_style
+- Added a menu to switch between eight colors and bold or normal text, also available with /trigger dc_config
 
 4.0.0 | 26.1 - 26.3
 - Settings menu in the pause screen and via /trigger dc_menu
