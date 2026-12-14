@@ -4,7 +4,7 @@
     "pack_format": 101,
     "description": [
       {
-        "text": "by Avie29 - v4.0.1\n",
+        "text": "by Avie - v4.0.1\n",
         "color": "#6d24db"
       },
       {
@@ -13,6 +13,6 @@
       }
     ],
     "min_format": 101,
-    "max_format": 200
+    "max_format": 129
   }
 }
