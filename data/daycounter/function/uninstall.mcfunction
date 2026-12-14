@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Avie - https://avie.cc/
+# Avie Terms & Conditions 1.0 - do not reupload or redistribute
+
 scoreboard objectives remove daycounter
 scoreboard objectives remove dc_toggle
 scoreboard objectives remove dc_style

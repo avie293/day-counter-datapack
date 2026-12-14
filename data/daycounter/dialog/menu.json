@@ -1,8 +1,9 @@
 {
+  "_copyright": "Copyright (c) 2026 Avie - https://avie.cc/ - Avie Terms & Conditions 1.0",
   "type": "minecraft:multi_action",
   "title": {
     "text": "Day Counter",
-    "color": "gold"
+    "color": "#ffaa06"
   },
   "can_close_with_escape": true,
   "columns": 1,
@@ -11,7 +12,7 @@
       "type": "minecraft:plain_message",
       "contents": {
         "text": "Personal settings. They only affect you.\nChoose a style or hide the counter.",
-        "color": "gray"
+        "color": "#aaaaa1"
       },
       "width": 300
     }
@@ -19,7 +20,8 @@
   "actions": [
     {
       "label": {
-        "text": "DAY 12"
+        "text": "DAY 12",
+        "color": "#fffff7"
       },
       "width": 250,
       "action": {
@@ -29,7 +31,8 @@
     },
     {
       "label": {
-        "text": "12"
+        "text": "12",
+        "color": "#fffff6"
       },
       "width": 250,
       "action": {
@@ -39,7 +42,8 @@
     },
     {
       "label": {
-        "text": "12 | 14:30"
+        "text": "12 | 14:30",
+        "color": "#fffff6"
       },
       "width": 250,
       "action": {
@@ -49,7 +53,8 @@
     },
     {
       "label": {
-        "text": "DAY 12 | 14:30"
+        "text": "DAY 12 | 14:30",
+        "color": "#fffff9"
       },
       "width": 250,
       "action": {
@@ -59,7 +64,8 @@
     },
     {
       "label": {
-        "text": "Show / hide the counter"
+        "text": "Show / hide the counter",
+        "color": "#fffff6"
       },
       "width": 250,
       "action": {
@@ -70,7 +76,8 @@
   ],
   "exit_action": {
     "label": {
-      "translate": "gui.back"
+      "translate": "gui.back",
+      "color": "#fffff5"
     },
     "width": 200
   }

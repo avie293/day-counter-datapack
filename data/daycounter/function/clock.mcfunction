@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Avie - https://avie.cc/
+# Avie Terms & Conditions 1.0 - do not reupload or redistribute
+
 # Time 0 is 06:00
 scoreboard players operation $time daycounter += #sunrise daycounter
 scoreboard players operation $time daycounter %= #ticks_per_day daycounter

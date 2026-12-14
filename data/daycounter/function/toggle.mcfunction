@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Avie - https://avie.cc/
+# Avie Terms & Conditions 1.0 - do not reupload or redistribute
+
 tag @s[tag=dc_hidden] add dc_temp
 tag @s[tag=!dc_temp] add dc_hidden
 tag @s[tag=dc_temp] remove dc_hidden
