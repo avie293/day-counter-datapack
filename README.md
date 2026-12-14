@@ -1,0 +1,13 @@
+# Day Counter
+
+Shows the current day of your world above the hotbar.
+
+Day Counter displays the number of days that have passed in your world in the action bar, optionally together with the in-game time. It is a **datapack that only needs to be installed in the world or on the server**, so players do not need to download anything, and it **does not change any gameplay**. Features include:
+
+- A day counter above the hotbar that is always up to date and does not flicker.
+- Four styles to choose from: `DAY 12`, `12`, `12 | 14:30` and `DAY 12 | 14:30`.
+- Every player can show or hide the counter for themselves with `/trigger dc_toggle`.
+- A settings menu in the pause screen to pick a style, which can also be opened with `/trigger dc_menu`.
+- A clean way to remove the pack with `/function daycounter:uninstall`.
+
+All settings are personal and only affect the player who changes them. Before removing the datapack from a world, run `/function daycounter:uninstall` once to delete its scoreboards and tags.
