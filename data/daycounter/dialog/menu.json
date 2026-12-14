@@ -3,18 +3,18 @@
   "type": "minecraft:multi_action",
   "title": {
     "text": "Day Counter",
-    "color": "#ffaa06"
+    "color": "gold"
   },
   "can_close_with_escape": true,
   "pause": false,
   "after_action": "none",
-  "columns": 2,
+  "columns": 1,
   "body": [
     {
       "type": "minecraft:plain_message",
       "contents": {
-        "text": "Personal settings. They only affect you.\nChoose a style or hide the counter.",
-        "color": "#aaaaa1"
+        "text": "Personal settings. They only affect you.",
+        "color": "gray"
       },
       "width": 300
     }
@@ -22,64 +22,9 @@
   "actions": [
     {
       "label": {
-        "text": "DAY 12",
-        "color": "#fffff7"
+        "text": "Counter settings..."
       },
-      "width": 150,
-      "action": {
-        "type": "minecraft:run_command",
-        "command": "trigger dc_style set 1"
-      }
-    },
-    {
-      "label": {
-        "text": "12",
-        "color": "#fffff6"
-      },
-      "width": 150,
-      "action": {
-        "type": "minecraft:run_command",
-        "command": "trigger dc_style set 2"
-      }
-    },
-    {
-      "label": {
-        "text": "12 | 14:30",
-        "color": "#fffff6"
-      },
-      "width": 150,
-      "action": {
-        "type": "minecraft:run_command",
-        "command": "trigger dc_style set 3"
-      }
-    },
-    {
-      "label": {
-        "text": "DAY 12 | 14:30",
-        "color": "#fffff9"
-      },
-      "width": 150,
-      "action": {
-        "type": "minecraft:run_command",
-        "command": "trigger dc_style set 4"
-      }
-    },
-    {
-      "label": {
-        "text": "Show / hide the counter",
-        "color": "#fffff6"
-      },
-      "width": 150,
-      "action": {
-        "type": "minecraft:run_command",
-        "command": "trigger dc_toggle"
-      }
-    },
-    {
-      "label": {
-        "text": "Color and text..."
-      },
-      "width": 150,
+      "width": 200,
       "action": {
         "type": "minecraft:run_command",
         "command": "trigger dc_config"
@@ -87,10 +32,19 @@
     },
     {
       "label": {
-        "translate": "gui.back",
-        "color": "#fffff5"
+        "text": "Show / hide the counter"
       },
-      "width": 150,
+      "width": 200,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger dc_toggle"
+      }
+    },
+    {
+      "label": {
+        "translate": "gui.back"
+      },
+      "width": 200,
       "action": {
         "type": "minecraft:run_command",
         "command": "trigger dc_config set 4"
