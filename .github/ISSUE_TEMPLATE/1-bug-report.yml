@@ -1,0 +1,46 @@
+name: Bug Report
+description: Something does not work as it should
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Datapack version
+      placeholder: v4.0.1
+    validations:
+      required: true
+
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: Minecraft version
+      placeholder: "26.4"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Where do you use the datapack?
+      options:
+        - Singleplayer
+        - Vanilla server
+        - Modded server (Fabric, NeoForge, ...)
+        - Plugin server (Paper, Spigot, ...)
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug, what you expected instead and how to reproduce it. Screenshots help a lot.
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional information
+      description: Other datapacks, mods or plugins you use, and a [mclo.gs](https://mclo.gs/) link to your log if there are errors in it.
