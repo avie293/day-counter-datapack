@@ -10,13 +10,53 @@
     {
       "type": "minecraft:plain_message",
       "contents": {
-        "text": "Personal settings. They only affect you.",
+        "text": "Personal settings. They only affect you.\nChoose a style or hide the counter.",
         "color": "gray"
       },
       "width": 300
     }
   ],
   "actions": [
+    {
+      "label": {
+        "text": "DAY 12"
+      },
+      "width": 250,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger dc_style set 1"
+      }
+    },
+    {
+      "label": {
+        "text": "12"
+      },
+      "width": 250,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger dc_style set 2"
+      }
+    },
+    {
+      "label": {
+        "text": "12 | 14:30"
+      },
+      "width": 250,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger dc_style set 3"
+      }
+    },
+    {
+      "label": {
+        "text": "DAY 12 | 14:30"
+      },
+      "width": 250,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "trigger dc_style set 4"
+      }
+    },
     {
       "label": {
         "text": "Show / hide the counter"

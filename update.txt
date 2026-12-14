@@ -1,3 +1,7 @@
+4.1.0 | 26.1 - 26.4
+- Added three more counter styles: only the number, the number with the time, and the day with the time
+- Every player can choose a style in the pause screen menu or with /trigger dc_style
+
 4.0.0 | 26.1 - 26.3
 - Settings menu in the pause screen and via /trigger dc_menu
 - Fixed the counter flickering: each player now gets exactly one actionbar per tick

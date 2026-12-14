@@ -1,5 +1,6 @@
 scoreboard objectives remove daycounter
 scoreboard objectives remove dc_toggle
+scoreboard objectives remove dc_style
 scoreboard objectives remove dc_bed_toggle
 scoreboard objectives remove dc_menu
 
