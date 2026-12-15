@@ -17,7 +17,7 @@
       "text": "Copyright (c) 2026 Avie - https://avie.cc/ - Avie Terms & Conditions 1.0",
       "color": "gray"
     },
-    "background": "minecraft:block/black_concrete",
+    "background": "minecraft:textures/block/black_concrete.png",
     "frame": "challenge",
     "show_toast": false,
     "announce_to_chat": false

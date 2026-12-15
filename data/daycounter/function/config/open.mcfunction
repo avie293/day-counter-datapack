@@ -1,9 +1,10 @@
 # Copyright (c) 2026 Avie - https://avie.cc/
 # Avie Terms & Conditions 1.0 - do not reupload or redistribute
 
-data modify storage daycounter:data config set value {bold:"false",text:"Normal",symbol:"",sleep:"Off"}
+data modify storage daycounter:data config set value {bold:"false",text:"Normal",symbol:"",sleep:"Off",visibility:"Shown"}
 execute if entity @s[tag=dc_bold] run data modify storage daycounter:data config merge value {bold:"true",text:"Bold"}
 execute if entity @s[tag=dc_sleep] run data modify storage daycounter:data config merge value {symbol:" ☽",sleep:"On"}
+execute if entity @s[tag=dc_hidden] run data modify storage daycounter:data config merge value {visibility:"Hidden"}
 
 execute if score @s dc_color matches 1 run data modify storage daycounter:data config merge value {color:"white",name:"White"}
 execute if score @s dc_color matches 2 run data modify storage daycounter:data config merge value {color:"yellow",name:"Yellow"}
