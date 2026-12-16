@@ -9,7 +9,7 @@ Day Counter displays the number of days that have passed in your world in the ac
 - Eight text colors, each in normal or bold.
 - An optional moon symbol (☽) behind the counter while you can sleep, including during rain and thunderstorms.
 - Every player can show or hide the counter for themselves with `/trigger dc_toggle`.
-- A settings menu in the pause screen with a preview of your counter, which can also be opened with `/trigger dc_menu`.
+- A settings menu in the pause screen with a preview of your counter, which can also be opened with `/trigger dc_menu`. In Minecraft 1.21 to 1.21.5 it opens in chat instead.
 - A clean way to remove the pack with `/function daycounter:uninstall`.
 
 All settings are personal and only affect the player who changes them. Before removing the datapack from a world, run `/function daycounter:uninstall` once to delete its scoreboards and tags.
