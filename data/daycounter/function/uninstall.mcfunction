@@ -21,4 +21,4 @@ data remove storage daycounter:data config
 data remove storage daycounter:data symbol
 
 tellraw @s [{"text":"Day Counter has been uninstalled. Remove or disable the datapack now, otherwise it keeps running.","color":"red"}]
-tellraw @s [{"text":"To disable it, use the command","color":"red"}," ",{"text":"[/datapack disable ...]","color":"yellow","click_event":{"action":"suggest_command","command":"/datapack disable "}}]
+tellraw @s [{"text":"To disable it, use the command","color":"red"}," ",{"text":"[/datapack disable ...]","color":"yellow","clickEvent":{"action":"suggest_command","value":"/datapack disable "},"click_event":{"action":"suggest_command","command":"/datapack disable "}}]
