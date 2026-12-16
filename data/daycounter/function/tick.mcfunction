@@ -15,7 +15,7 @@ execute if entity @a[tag=!dc_hidden,tag=dc_sleep] if function daycounter:can_sle
 
 execute if entity @a[tag=!dc_hidden,scores={daycounter=3..4}] run function daycounter:clock
 
-data modify storage daycounter:data symbol set value ""
+data modify storage daycounter:data symbol set value {text:""}
 execute as @a[tag=!dc_hidden,tag=!dc_can_sleep] run function daycounter:color
-data modify storage daycounter:data symbol set value " ☽"
+data modify storage daycounter:data symbol set value {text:" ☽"}
 execute as @a[tag=!dc_hidden,tag=dc_can_sleep] run function daycounter:color
