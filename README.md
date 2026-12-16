@@ -2,6 +2,8 @@
 
 Shows the current day of your world above the hotbar.
 
+![ingame](https://license.avie.cc/assets/img_mc/variant_day_0.png)
+
 Day Counter displays the number of days that have passed in your world in the action bar, optionally together with the in-game time. It is a **datapack that only needs to be installed in the world or on the server**, so players do not need to download anything, and it **does not change any gameplay**. Features include:
 
 - A day counter above the hotbar that is always up to date and does not flicker.
