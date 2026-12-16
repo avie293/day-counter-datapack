@@ -1,8 +1,3 @@
-4.0.1 | 1.21 - 1.21.11
-- Day Counter 4.0.1 for Minecraft 1.21 to 1.21.11
-- From 1.21.6 on the settings menu is in the pause screen, in older versions it opens in chat
-- The chat menu can also show or hide the counter
-
 4.0.1 | 26.1 - 26.4
 - Added three more counter styles: only the number, the number with the time, and the day with the time
 - Every player can choose a style in the pause screen menu or with /trigger dc_style
