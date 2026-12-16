@@ -14,6 +14,14 @@ execute if score @s dc_color matches 5 run data modify storage daycounter:data c
 execute if score @s dc_color matches 6 run data modify storage daycounter:data config merge value {color:"blue",name:"Blue"}
 execute if score @s dc_color matches 7 run data modify storage daycounter:data config merge value {color:"aqua",name:"Aqua"}
 execute if score @s dc_color matches 8 run data modify storage daycounter:data config merge value {color:"green",name:"Green"}
+execute if score @s dc_color matches 9 run data modify storage daycounter:data config merge value {color:"dark_green",name:"Dark Green"}
+execute if score @s dc_color matches 10 run data modify storage daycounter:data config merge value {color:"dark_blue",name:"Dark Blue"}
+execute if score @s dc_color matches 11 run data modify storage daycounter:data config merge value {color:"dark_aqua",name:"Dark Aqua"}
+execute if score @s dc_color matches 12 run data modify storage daycounter:data config merge value {color:"dark_red",name:"Dark Red"}
+execute if score @s dc_color matches 13 run data modify storage daycounter:data config merge value {color:"dark_purple",name:"Dark Purple"}
+execute if score @s dc_color matches 14 run data modify storage daycounter:data config merge value {color:"gray",name:"Gray"}
+execute if score @s dc_color matches 15 run data modify storage daycounter:data config merge value {color:"dark_gray",name:"Dark Gray"}
+execute if score @s dc_color matches 16 run data modify storage daycounter:data config merge value {color:"black",name:"Black"}
 
 execute if score @s daycounter matches 1 run data modify storage daycounter:data config.preview set value "DAY 12"
 execute if score @s daycounter matches 2 run data modify storage daycounter:data config.preview set value "12"
