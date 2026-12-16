@@ -1,0 +1,30 @@
+{
+  "_copyright": "Copyright (c) 2026 Avie - https://avie.cc/ - Avie Terms & Conditions 1.0",
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head",
+      "components": {
+        "minecraft:profile": {
+          "name": "Avie29"
+        }
+      }
+    },
+    "title": {
+      "text": "Avies Datapacks",
+      "color": "#d4529e"
+    },
+    "description": {
+      "text": "Copyright (c) 2026 Avie - https://avie.cc/ - Avie Terms & Conditions 1.0",
+      "color": "gray"
+    },
+    "background": "minecraft:textures/block/black_concrete.png",
+    "frame": "challenge",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "criteria": {
+    "tick": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}
