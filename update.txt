@@ -1,5 +1,5 @@
 4.1.0 | 1.21 - 26.4
-- Day Counter now supports Minecraft 1.21 to 26.4 in one datapack
+- 1.21.x support
 - In 1.21 to 1.21.5 the settings menu opens in chat with /trigger dc_menu, as these versions have no pause screen menu
 
 4.0.1 | 26.1 - 26.4
