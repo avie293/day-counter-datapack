@@ -1,5 +1,9 @@
 # Day Counter
 
+<p align="center" style="text-align: center;"><img src="https://raw.githubusercontent.com/avie293/day-counter-datapack/main/pack.png" alt="Day Counter" width="80"></p>
+
+***
+
 Shows the current day of your world above the hotbar.
 
 ![ingame](https://license.avie.cc/assets/img_mc/variant_day_0.png)
