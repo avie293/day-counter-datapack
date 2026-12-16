@@ -1,6 +1,7 @@
 4.1.0 | 1.21 - 26.4
 - 1.21.x support
 - In 1.21 to 1.21.5 the settings menu opens in chat with /trigger dc_menu, as these versions have no pause screen menu
+- The show / hide button in the menu now keeps the menu open and shows whether the counter is shown or hidden
 
 4.0.1 | 26.1 - 26.4
 - Added three more counter styles: only the number, the number with the time, and the day with the time

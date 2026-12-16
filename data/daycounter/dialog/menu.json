@@ -32,12 +32,12 @@
     },
     {
       "label": {
-        "text": "Show / hide the counter"
+        "text": "Counter: Shown / Hidden"
       },
       "width": 200,
       "action": {
         "type": "minecraft:run_command",
-        "command": "trigger dc_toggle"
+        "command": "trigger dc_config set 7"
       }
     },
     {

@@ -18,6 +18,7 @@ tag @a remove dc_bed_temp
 tag @a remove dc_can_sleep
 
 data remove storage daycounter:data config
+data remove storage daycounter:data menu
 data remove storage daycounter:data symbol
 
 tellraw @s [{"text":"Day Counter has been uninstalled. Remove or disable the datapack now, otherwise it keeps running.","color":"red"}]
