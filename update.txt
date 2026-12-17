@@ -1,3 +1,6 @@
+4.2.0 | 1.21 - 26.4.1 (Unreleased)
+- Added new color options
+
 4.1.0 | 1.21 - 26.4
 - 1.21.x support
 - In 1.21 to 1.21.5 the settings menu opens in chat with /trigger dc_menu, as these versions have no pause screen menu
