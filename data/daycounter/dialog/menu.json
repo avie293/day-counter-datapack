@@ -42,6 +42,30 @@
     },
     {
       "label": {
+        "text": "Curseforge",
+        "color": "#F16436",
+        "bold": true
+      },
+      "width": 200,
+      "action": {
+        "type": "minecraft:open_url",
+        "url": "https://www.curseforge.com/minecraft/data-packs/day-counter"
+      }
+    },
+    {
+      "label": {
+        "text": "Modrinth",
+        "color": "#00AF5C",
+        "bold": true
+      },
+      "width": 200,
+      "action": {
+        "type": "minecraft:open_url",
+        "url": "https://modrinth.com/datapack/avie-day-counter-datapack"
+      }
+    },
+    {
+      "label": {
         "translate": "gui.back"
       },
       "width": 200,
