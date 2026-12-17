@@ -1,6 +1,6 @@
 # Day Counter
 
-<p align="center" style="text-align: center;"><img src="https://raw.githubusercontent.com/avie293/day-counter-datapack/main/pack.png" alt="Day Counter" width="80"></p>
+<p align="center"><img src="https://license.avie.cc/assets/img_mc/daycounter_banner.png" alt="Day Counter"></p>
 
 ***
 
