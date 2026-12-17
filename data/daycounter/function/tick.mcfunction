@@ -1,7 +1,7 @@
 # Copyright (c) 2026 Avie - https://avie.cc/
 # Avie Terms & Conditions 1.0 - do not reupload or redistribute
 
-execute as @a unless score @s dc_color matches 1..8 run function daycounter:init
+execute as @a unless score @s dc_color matches 1..16 run function daycounter:init
 scoreboard players enable @a dc_toggle
 scoreboard players enable @a dc_style
 execute as @a[scores={dc_toggle=1..}] run function daycounter:toggle

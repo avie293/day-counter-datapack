@@ -1,7 +1,7 @@
 # Copyright (c) 2026 Avie - https://avie.cc/
 # Avie Terms & Conditions 1.0 - do not reupload or redistribute
 
-# Macros cache 8 variants, so there are 8 colors and the color is the only argument
+# Macros cache 16 variants, so there are 16 colors and the color is the only argument
 execute if score @s dc_color matches 1 run return run function daycounter:show {color:"white"}
 execute if score @s dc_color matches 2 run return run function daycounter:show {color:"yellow"}
 execute if score @s dc_color matches 3 run return run function daycounter:show {color:"gold"}
