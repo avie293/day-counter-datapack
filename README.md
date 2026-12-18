@@ -4,6 +4,14 @@
 
 ***
 
+<p align="center"><b>Available on</b><br>
+<a href="https://redirect.avie.cc/project/day-counter">CurseForge, Modrinth and GitHub</a></p>
+
+<p align="center"><b>Questions or ideas?</b><br>
+<a href="https://discord.gg/57TZ8BJvd9">Join my Discord</a></p>
+
+***
+
 Shows the current day of your world above the hotbar.
 
 ![ingame](https://license.avie.cc/assets/img_mc/variant_day_0.png)
