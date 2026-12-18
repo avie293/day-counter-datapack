@@ -65,6 +65,16 @@
       }
     },
     {
+      "label":{
+        "text": "Avie Terms & Conditions"
+      },
+      "width": 200,
+      "action": {
+        "type": "minecraft:open_url",
+        "url": "https://license.avie.cc/"
+      }
+    },
+    {
       "label": {
         "translate": "gui.back"
       },
