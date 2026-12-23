@@ -10,6 +10,11 @@
 <p align="center"><b>Questions or ideas?</b><br>
 <a href="https://discord.gg/57TZ8BJvd9">Join my Discord</a></p>
 
+<p align="center"><b>My other projects</b><br>
+<a href="https://redirect.avie.cc/project/waypoints"><img src="https://raw.githubusercontent.com/avie293/.github/main/assets/logos/waypoints.png" alt="Avies Waypoints" title="Avies Waypoints" width="96" height="96"></a>
+<a href="https://redirect.avie.cc/project/better-world-selection"><img src="https://raw.githubusercontent.com/avie293/.github/main/assets/logos/better-world-selection.png" alt="Better World Selection" title="Better World Selection" width="96" height="96"></a>
+<a href="https://redirect.avie.cc/project/shader-fps-slider"><img src="https://raw.githubusercontent.com/avie293/.github/main/assets/logos/shader-fps-slider.png" alt="Shader Fps Slider" title="Shader Fps Slider" width="96" height="96"></a></p>
+
 ***
 
 Shows the current day of your world above the hotbar.
